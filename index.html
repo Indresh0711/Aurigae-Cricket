@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurigae Cricket</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(2,6,23,0.95);
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 15px;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #22c55e;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)),
+    url('https://images.unsplash.com/photo-1540747913346-19e32dc3e97e');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 60px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero p {
+  color: #cbd5e1;
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 14px;
+  width: 260px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: #334155;
+}
+
+.vs {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #22c55e;
+  display: flex;
+  align-items: center;
+}
+
+/* ABOUT */
+.about h3 {
+  color: #22c55e;
+  margin-top: 25px;
+}
+
+.about p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#teams">Teams</a>
+  <a href="#stats">Stats</a>
+  <a href="#about">About</a>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div>
+    <h1>Welcome to Aurigae Cricket</h1>
+    <p>The home of Aurigae Residency's cricket legacy</p>
+  </div>
+</header>
+
+<!-- TEAMS -->
+<section id="teams">
+
+<h2>Teams & Players</h2>
+
+<div class="cards">
+
+  <div class="card">
+    <h3>Aurigae Indians</h3>
+    <p>Viraj</p>
+    <p>Arth</p>
+    <p>Ayush</p>
+    <p>Bittu</p>
+    <p>Indresh</p>
+  </div>
+
+  <div class="card">
+    <h3>Black Mamba</h3>
+    <p>Heet</p>
+    <p>Harsh</p>
+    <p>Anurag</p>
+    <p>Himank</p>
+    <p>IDK</p>
+  </div>
+
+</div>
+
+<div class="cards" style="margin-top:30px;">
+
+  <div class="card">
+    <h3>New Talent</h3>
+    <p>Prithvi</p>
+    <p>Ansh</p>
+    <p>Reyansh</p>
+  </div>
+
+  <div class="card">
+    <h3>Former Cricketer</h3>
+    <p>Vikhyat Shukla (Aurigae Indians)</p>
+  </div>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+<section id="stats">
+
+<h2>Head-to-Head Rivalry</h2>
+
+<div class="cards">
+
+  <div class="card">
+    <h3>Aurigae Indians</h3>
+    <p>🏆 ARC: 1</p>
+    <p>🏏 Test: 1</p>
+    <p>⚡ T20: 1</p>
+    <p>🌍 CL: 1</p>
+  </div>
+
+  <div class="vs">VS</div>
+
+  <div class="card">
+    <h3>Black Mamba</h3>
+    <p>🏆 ARC: 2</p>
+    <p>🏏 Test: 2</p>
+    <p>⚡ T20: 1</p>
+  </div>
+
+</div>
+
+</section>
+
+<!-- ABOUT LAST -->
+<section class="about" id="about">
+
+<h2>About Aurigae Cricket</h2>
+
+<p>
+Aurigae Cricket is the official cricket ecosystem of Aurigae Residency, built to promote competitive and community-driven cricket among residents. It has grown into a structured sporting platform with multiple tournaments across different formats including Test, T20, ARC, and Champions League.
+</p>
+
+<h3>Governance</h3>
+
+<p>
+Aurigae Cricket is controlled by a governing body called BCCA (Board of Control for Cricket in Aurigae). The BCCA oversees tournament organization, rules, scheduling, and fair play to ensure a structured and professional cricket environment.
+</p>
+
+<p>
+The BCCA was formed in August 2024, marking the official beginning of organized cricket administration within Aurigae Residency.
+</p>
+
+<h3>Vision</h3>
+
+<p>
+The vision of Aurigae Cricket is to create a long-lasting cricket culture that encourages teamwork, rivalry, sportsmanship, and continuous improvement among players.
+</p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Aurigae Cricket | Powered by BCCA
+</footer>
+
+</body>
+</html>
